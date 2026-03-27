@@ -1,0 +1,12 @@
+[package]
+name = "Blocked"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+bevy = "0.18.1"
+bevy_solari = "0.18.1"
+bevy_pbr = "0.18.1"
+
+[patch.crates-io]
+naga = { git = "https://github.com/gfx-rs/wgpu.git", rev = "7a2afeb014cb30a976059717c4ae7c85f01d858e", package = "naga" }
